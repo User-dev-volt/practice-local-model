@@ -23,7 +23,7 @@ second-brain reorg — no recorded work since the initial commit (2026-04-25).
 ---
 
 ## Next Action
-Define the concrete goal for this project (what are you practicing — fine-tuning, inference, a specific model?) and set a first physical action. Then move code to `D:\Projects\Practice local model`.
+Clarify whether this is a BMAD *development* sandbox or a *live project* using BMAD. That determines whether to reorganize or update docs to match reality.
 
 ---
 
